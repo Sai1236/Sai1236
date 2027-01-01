@@ -76,13 +76,6 @@ protein breakdowns across major chains using Python and Pandas.
 → [View Project](https://github.com/Sai1236/Fast_Food_nutrition)
  
 ---
- 
-## 📈 GitHub Stats
- 
-![Sai's GitHub Stats](./profile/stats.svg)
-![Top Languages](./profile/top-langs.svg)
- 
----
 ## Snake Animation
 ![snake gif](https://raw.githubusercontent.com/Sai1236/Sai1236/output/github-snake-dark.svg)
  
