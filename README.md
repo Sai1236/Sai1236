@@ -79,8 +79,8 @@ protein breakdowns across major chains using Python and Pandas.
  
 ## 📈 GitHub Stats
  
-![Sai's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sai1236&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sai1236&layout=compact&theme=dark&hide_border=true)
+![Sai's GitHub Stats](./profile/stats.svg)
+![Top Languages](./profile/top-langs.svg)
  
 ---
 ## Snake Animation
